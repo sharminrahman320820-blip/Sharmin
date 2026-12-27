@@ -2,149 +2,111 @@
   "entities": {
     "PortfolioSite": {
       "title": "PortfolioSite",
-      "description": "Public profile, hero copy, metrics, contact details, and social links for the portfolio.",
+      "description": "Main profile, hero, mission, contact, and social settings for Sharmin Akter's portfolio.",
       "type": "object",
       "properties": {
         "fullName": { "type": "string", "minLength": 1, "maxLength": 80 },
         "brandMark": { "type": "string", "minLength": 1, "maxLength": 30 },
-        "tagline": { "type": "string", "maxLength": 160 },
-        "heroHeadline": { "type": "string", "minLength": 1, "maxLength": 140 },
-        "heroBio": { "type": "string", "maxLength": 600 },
-        "heroImageUrl": { "type": "string", "maxLength": 500 },
-        "aboutHeading": { "type": "string", "maxLength": 120 },
-        "aboutBio": { "type": "string", "maxLength": 1500 },
-        "location": { "type": "string", "maxLength": 80 },
-        "email": { "type": "string", "maxLength": 160 },
-        "phone": { "type": "string", "maxLength": 40 },
-        "resumeUrl": { "type": "string", "maxLength": 500 },
-        "availability": { "type": "string", "maxLength": 80 },
-        "stat1Label": { "type": "string", "maxLength": 40 },
+        "roleTagline": { "type": "string", "maxLength": 140 },
+        "heroHeadline": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "heroBio": { "type": "string", "maxLength": 700 },
+        "heroImageUrl": { "type": "string", "maxLength": 600 },
+        "specialistLabel": { "type": "string", "maxLength": 80 },
+        "specialtiesText": { "type": "string", "maxLength": 240 },
         "stat1Value": { "type": "string", "maxLength": 24 },
-        "stat2Label": { "type": "string", "maxLength": 40 },
+        "stat1Label": { "type": "string", "maxLength": 48 },
         "stat2Value": { "type": "string", "maxLength": 24 },
-        "stat3Label": { "type": "string", "maxLength": 40 },
-        "stat3Value": { "type": "string", "maxLength": 24 },
-        "socialGithub": { "type": "string", "maxLength": 300 },
-        "socialLinkedin": { "type": "string", "maxLength": 300 },
-        "socialFacebook": { "type": "string", "maxLength": 300 },
-        "socialInstagram": { "type": "string", "maxLength": 300 },
-        "socialBehance": { "type": "string", "maxLength": 300 },
+        "stat2Label": { "type": "string", "maxLength": 48 },
+        "aboutHeading": { "type": "string", "maxLength": 120 },
+        "aboutBio": { "type": "string", "maxLength": 1200 },
+        "missionHeading": { "type": "string", "maxLength": 80 },
+        "missionQuote": { "type": "string", "maxLength": 600 },
+        "contactHeading": { "type": "string", "maxLength": 80 },
+        "contactBio": { "type": "string", "maxLength": 500 },
+        "email": { "type": "string", "maxLength": 160 },
+        "whatsappNumber": { "type": "string", "maxLength": 32 },
+        "footerText": { "type": "string", "maxLength": 160 },
         "accentColor": { "type": "string", "minLength": 7, "maxLength": 7, "pattern": "^#[0-9a-fA-F]{6}$" },
         "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": [
-        "fullName", "brandMark", "tagline", "heroHeadline", "heroBio", "heroImageUrl",
-        "aboutHeading", "aboutBio", "location", "email", "phone", "resumeUrl", "availability",
-        "stat1Label", "stat1Value", "stat2Label", "stat2Value", "stat3Label", "stat3Value",
-        "socialGithub", "socialLinkedin", "socialFacebook", "socialInstagram", "socialBehance",
-        "accentColor", "updatedAt"
+        "fullName", "brandMark", "roleTagline", "heroHeadline", "heroBio", "heroImageUrl",
+        "specialistLabel", "specialtiesText", "stat1Value", "stat1Label", "stat2Value", "stat2Label",
+        "aboutHeading", "aboutBio", "missionHeading", "missionQuote", "contactHeading", "contactBio",
+        "email", "whatsappNumber", "footerText", "accentColor", "updatedAt"
       ]
     },
-    "PortfolioProject": {
-      "title": "PortfolioProject",
-      "description": "Showcase project card and full lightbox details.",
+    "PortfolioPillar": {
+      "title": "PortfolioPillar",
+      "description": "About section highlight card.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "sortOrder": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "description", "sortOrder", "updatedAt"]
+    },
+    "PortfolioService": {
+      "title": "PortfolioService",
+      "description": "Service offered in the What I Do section.",
       "type": "object",
       "properties": {
         "title": { "type": "string", "minLength": 1, "maxLength": 100 },
-        "category": { "type": "string", "minLength": 1, "maxLength": 40 },
-        "summary": { "type": "string", "maxLength": 400 },
-        "description": { "type": "string", "maxLength": 2000 },
-        "imageUrl": { "type": "string", "maxLength": 500 },
-        "liveUrl": { "type": "string", "maxLength": 500 },
-        "repoUrl": { "type": "string", "maxLength": 500 },
-        "year": { "type": "string", "maxLength": 16 },
-        "tools": { "type": "string", "maxLength": 160 },
-        "featured": { "type": "boolean" },
+        "description": { "type": "string", "minLength": 1, "maxLength": 400 },
         "sortOrder": { "type": "number" },
-        "createdAt": { "type": "string", "format": "date-time" },
         "updatedAt": { "type": "string", "format": "date-time" }
       },
-      "required": [
-        "title", "category", "summary", "description", "imageUrl", "liveUrl",
-        "repoUrl", "year", "tools", "featured", "sortOrder", "createdAt", "updatedAt"
-      ]
+      "required": ["title", "description", "sortOrder", "updatedAt"]
     },
-    "PortfolioSkill": {
-      "title": "PortfolioSkill",
-      "description": "Skill entry with category and proficiency percentage.",
+    "PortfolioTool": {
+      "title": "PortfolioTool",
+      "description": "Creative tool card with short monogram badge.",
       "type": "object",
       "properties": {
-        "name": { "type": "string", "minLength": 1, "maxLength": 60 },
-        "category": { "type": "string", "minLength": 1, "maxLength": 40 },
-        "level": { "type": "number" },
+        "badge": { "type": "string", "minLength": 1, "maxLength": 6 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 160 },
         "sortOrder": { "type": "number" },
         "updatedAt": { "type": "string", "format": "date-time" }
       },
-      "required": ["name", "category", "level", "sortOrder", "updatedAt"]
-    },
-    "PortfolioTimeline": {
-      "title": "PortfolioTimeline",
-      "description": "Education or experience milestone.",
-      "type": "object",
-      "properties": {
-        "type": { "type": "string", "enum": ["education", "experience"] },
-        "title": { "type": "string", "minLength": 1, "maxLength": 100 },
-        "organization": { "type": "string", "minLength": 1, "maxLength": 120 },
-        "period": { "type": "string", "minLength": 1, "maxLength": 60 },
-        "description": { "type": "string", "maxLength": 500 },
-        "sortOrder": { "type": "number" },
-        "updatedAt": { "type": "string", "format": "date-time" }
-      },
-      "required": ["type", "title", "organization", "period", "description", "sortOrder", "updatedAt"]
-    },
-    "PortfolioCertificate": {
-      "title": "PortfolioCertificate",
-      "description": "Certificate or achievement record.",
-      "type": "object",
-      "properties": {
-        "title": { "type": "string", "minLength": 1, "maxLength": 100 },
-        "issuer": { "type": "string", "minLength": 1, "maxLength": 100 },
-        "year": { "type": "string", "maxLength": 16 },
-        "credentialUrl": { "type": "string", "maxLength": 500 },
-        "sortOrder": { "type": "number" },
-        "updatedAt": { "type": "string", "format": "date-time" }
-      },
-      "required": ["title", "issuer", "year", "credentialUrl", "sortOrder", "updatedAt"]
+      "required": ["badge", "name", "description", "sortOrder", "updatedAt"]
     },
     "PortfolioMessage": {
       "title": "PortfolioMessage",
-      "description": "Contact form submission readable strictly by admin.",
+      "description": "Quick message inquiry logged from the WhatsApp contact form.",
       "type": "object",
       "properties": {
         "name": { "type": "string", "minLength": 1, "maxLength": 80 },
-        "email": { "type": "string", "minLength": 3, "maxLength": 160 },
-        "subject": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "serviceName": { "type": "string", "minLength": 1, "maxLength": 120 },
         "message": { "type": "string", "minLength": 1, "maxLength": 2000 },
         "read": { "type": "boolean" },
         "createdAt": { "type": "string", "format": "date-time" }
       },
-      "required": ["name", "email", "subject", "message", "read", "createdAt"]
+      "required": ["name", "serviceName", "message", "read", "createdAt"]
     }
   },
   "firestore": {
     "/portfolioSite/{docId}": {
       "schema": { "$ref": "#/entities/PortfolioSite" },
-      "description": "Single-document public portfolio configuration."
+      "description": "Public portfolio site settings (docId: main)."
     },
-    "/portfolioProjects/{projectId}": {
-      "schema": { "$ref": "#/entities/PortfolioProject" },
-      "description": "Portfolio project items."
+    "/portfolioPillars/{pillarId}": {
+      "schema": { "$ref": "#/entities/PortfolioPillar" },
+      "description": "About section creative highlights."
     },
-    "/portfolioSkills/{skillId}": {
-      "schema": { "$ref": "#/entities/PortfolioSkill" },
-      "description": "Skills and proficiency records."
+    "/portfolioServices/{serviceId}": {
+      "schema": { "$ref": "#/entities/PortfolioService" },
+      "description": "List of creative digital services."
     },
-    "/portfolioTimeline/{itemId}": {
-      "schema": { "$ref": "#/entities/PortfolioTimeline" },
-      "description": "Education and experience timeline entries."
-    },
-    "/portfolioCertificates/{certId}": {
-      "schema": { "$ref": "#/entities/PortfolioCertificate" },
-      "description": "Certificates and achievements."
+    "/portfolioTools/{toolId}": {
+      "schema": { "$ref": "#/entities/PortfolioTool" },
+      "description": "Creative software and AI platforms."
     },
     "/portfolioMessages/{msgId}": {
       "schema": { "$ref": "#/entities/PortfolioMessage" },
-      "description": "Public contact submissions readable only by admin."
+      "description": "Visitor inquiries readable strictly by admin."
     }
   }
 }

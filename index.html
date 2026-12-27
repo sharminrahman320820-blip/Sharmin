@@ -3,35 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Sharmin Akter — Personal Portfolio</title>
-    <meta name="description" content="Personal portfolio of Sharmin Akter — creative web designer and frontend developer showcasing selected works, skills, education, and contact details." />
-    <meta property="og:title" content="Sharmin Akter — Personal Portfolio" />
-    <meta property="og:description" content="Creative web designer and frontend developer crafting thoughtful digital experiences." />
+    <title>Sharmin Akter — Digital Marketer, Graphic Designer &amp; AI Creator</title>
+    <meta name="description" content="Meet Sharmin Akter – Turning Creative Ideas into Digital Experiences. Digital Marketer, Graphic Designer, and AI Content Creator helping brands grow online." />
+    <meta property="og:title" content="Sharmin Akter — Creative Digital Specialist" />
+    <meta property="og:description" content="Graphic Design, Brand Identity, Digital Marketing, AI Video & UGC, and TVC Ads." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <!-- Top Navigation Bar (Strict 3-zone contract) -->
+    <!-- Top Bar -->
     <header class="site-header" id="site-header">
       <div class="container header-inner">
         <a href="#home" class="brand-mark" id="nav-brand">Sharmin Akter</a>
 
-        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <nav class="site-nav" aria-label="Primary navigation">
           <a href="#home">Home</a>
           <a href="#about">About</a>
-          <a href="#work">Work</a>
-          <a href="#resume">Resume</a>
-          <a href="#contact">Contact</a>
+          <a href="#services">Services</a>
+          <a href="#tools">Tools</a>
+          <a href="#mission">Mission</a>
         </nav>
 
-        <div class="header-cta-wrap">
-          <button type="button" id="open-admin-header" class="btn btn-outline btn-sm">Admin</button>
+        <div class="header-actions">
+          <button type="button" id="open-admin-header" class="btn btn-text btn-sm desktop-only">Admin</button>
+          <a href="#contact" class="btn btn-primary btn-sm desktop-only">Let's Connect</a>
           <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
               <line x1="4" y1="7" x2="20" y2="7" />
               <line x1="4" y1="12" x2="20" y2="12" />
               <line x1="4" y1="17" x2="20" y2="17" />
@@ -40,219 +41,216 @@
         </div>
       </div>
 
-      <!-- Mobile Navigation Sheet -->
       <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Mobile navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#skills">Skills</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
-        <button type="button" id="open-admin-mobile" class="btn btn-primary btn-sm">Admin Studio</button>
+        <a href="#services">Services</a>
+        <a href="#tools">Tools</a>
+        <a href="#mission">Mission</a>
+        <a href="#contact">Let's Connect</a>
+        <button type="button" id="open-admin-mobile" class="btn btn-outline btn-sm">Admin Studio</button>
       </nav>
     </header>
 
     <main>
-      <!-- Hero Split Section -->
+      <!-- Hero Section -->
       <section id="home" class="hero-section">
         <div class="container">
           <div class="hero-grid">
             <div class="hero-copy">
-              <p class="eyebrow" id="hero-tagline">Web Designer &amp; Frontend Developer · Dhaka</p>
-              <h1 id="hero-headline">Crafting thoughtful digital experiences with warmth and clarity.</h1>
-              <p class="hero-bio" id="hero-bio">
-                I am Sharmin Akter. I design and build responsive websites, clean interfaces, and expressive brand identities that help ideas feel effortless online.
-              </p>
+              <p class="hero-role" id="hero-role">Digital Marketer • Graphic Designer • AI Creator</p>
+              <h1 id="hero-headline">Meet Sharmin Akter – Turning Creative Ideas into Digital Experiences</h1>
+              <div class="hero-bio-wrap">
+                <p id="hero-bio">
+                  Hello and welcome to my creative world! My name is Sharmin Akter, and I am a passionate Digital Marketer, Graphic Designer, and AI Content Creator. I love transforming ideas into visually appealing designs, engaging content, and meaningful digital experiences.
+                </p>
+              </div>
               <div class="hero-actions">
-                <a href="#work" class="btn btn-primary">View Selected Work</a>
-                <a href="#contact" class="btn btn-text">Get in touch →</a>
+                <a id="hero-wa-cta" href="https://wa.me/8801353644425" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <span>Let's Connect on WhatsApp</span>
+                </a>
+                <a href="#services" class="btn btn-outline">Explore Services</a>
               </div>
             </div>
 
-            <div class="hero-media">
-              <div class="portrait-frame">
+            <div class="hero-profile-card">
+              <div class="portrait-wrap">
                 <img
                   id="hero-image"
-                  src="./src/assets/images/hero_portrait_sharmin_1798364744781.jpg"
-                  alt="Portrait of Sharmin Akter"
+                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEji5qHaFk_enr7pHOpm-rsRVRTUtmhTgA9EBVvTPxkKaAMXY6LF7_OePFrdOZ-6h-ECcyXgAAaQN-jOusEvToLkNUQ0qHuj1tilfDKxAOYbfaFB3iBge5fEecjMfBT1Z9-pAhR9khWd2000ykW1DuhU5qmHLAHpCnGSXxQuXj8OsVp5DSY5hyphenhyphenT9rY-l/s320/Professional%20Portrait%20with%20Inspirational%20Office%20Backdrop%20%281%29.png"
+                  alt="Sharmin Akter"
                   referrerpolicy="no-referrer"
                 />
-                <div class="img-fallback hidden" id="hero-img-fallback">SA</div>
+              </div>
+              <div class="profile-card-meta">
+                <h2 id="card-name">Sharmin Akter</h2>
+                <p class="card-subtitle" id="card-specialist">Creative Digital Specialist</p>
+                <p class="card-specialties" id="card-specialties">
+                  Graphic Design · Brand Identity · Digital Marketing · AI Video &amp; UGC · TVC Ads
+                </p>
               </div>
             </div>
           </div>
 
-          <!-- Full-width 3-column metrics strip below split -->
-          <div class="metrics-strip">
-            <div class="metric-item">
-              <span class="metric-value tabular-nums" id="stat-1-value">03+</span>
-              <span class="metric-label" id="stat-1-label">Years of creative practice</span>
+          <!-- Full-width Stats Row -->
+          <div class="stats-row">
+            <div class="stat-item">
+              <strong class="tabular-nums" id="stat-1-value">100%</strong>
+              <span id="stat-1-label">Creative Dedication</span>
             </div>
-            <div class="metric-item">
-              <span class="metric-value tabular-nums" id="stat-2-value">24+</span>
-              <span class="metric-label" id="stat-2-label">Web &amp; brand projects</span>
+            <div class="stat-item">
+              <strong id="stat-2-value">Global</strong>
+              <span id="stat-2-label">Remote Collaboration</span>
             </div>
-            <div class="metric-item">
-              <span class="metric-value tabular-nums" id="stat-3-value">100%</span>
-              <span class="metric-label" id="stat-3-label">Responsive &amp; user-focused</span>
+            <div class="stat-item">
+              <strong class="tabular-nums" id="stat-3-value">08</strong>
+              <span id="stat-3-label">Creative Digital Services</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Editorial Marquee Divider -->
+      <!-- Subtle Editorial Ribbon -->
       <div class="marquee-band" aria-hidden="true">
         <div class="marquee-track">
-          <span>Web Design</span><span class="sep">·</span>
-          <span>Frontend Development</span><span class="sep">·</span>
+          <span>Graphic Design</span><span class="sep">·</span>
           <span>Brand Identity</span><span class="sep">·</span>
-          <span>UI/UX Systems</span><span class="sep">·</span>
-          <span>Creative Direction</span><span class="sep">·</span>
-          <span>Web Design</span><span class="sep">·</span>
-          <span>Frontend Development</span><span class="sep">·</span>
+          <span>Digital Marketing</span><span class="sep">·</span>
+          <span>AI Video &amp; UGC</span><span class="sep">·</span>
+          <span>TVC Ads</span><span class="sep">·</span>
+          <span>Graphic Design</span><span class="sep">·</span>
           <span>Brand Identity</span><span class="sep">·</span>
-          <span>UI/UX Systems</span><span class="sep">·</span>
-          <span>Creative Direction</span><span class="sep">·</span>
+          <span>Digital Marketing</span><span class="sep">·</span>
+          <span>AI Video &amp; UGC</span><span class="sep">·</span>
+          <span>TVC Ads</span><span class="sep">·</span>
         </div>
       </div>
 
-      <!-- About Section -->
+      <!-- About Me -->
       <section id="about" class="section">
         <div class="container">
-          <div class="two-col-editorial">
-            <div class="section-lead">
-              <p class="section-index">01. About</p>
-              <h2 id="about-heading">Designing calm, functional spaces on the web.</h2>
-              <p class="meta-line" id="about-meta">Dhaka, Bangladesh · Available for projects</p>
+          <div class="about-layout">
+            <div class="section-intro">
+              <p class="section-kicker">About Me</p>
+              <h2 id="about-heading">My Creative Journey</h2>
             </div>
 
-            <div class="about-body">
-              <p id="about-bio" class="lead-prose">
-                I specialize in turning concepts into fast, expressive, and accessible websites. Combining clean typography with structured HTML, CSS, JavaScript, and modern cloud backends like Firebase, I focus on creating digital work that feels honest, intuitive, and easy to manage.
+            <div class="about-prose">
+              <p id="about-bio">
+                Creativity has always inspired me. Over time, I developed my skills in graphic design, digital marketing, and AI-powered content creation. My goal is to help individuals, entrepreneurs, and businesses build a strong online presence through creative and effective digital solutions.
               </p>
-
-              <dl class="about-details">
-                <div>
-                  <dt>Email</dt>
-                  <dd><a id="about-email-link" href="mailto:Sharminakter320820@gmail.com">Sharminakter320820@gmail.com</a></dd>
-                </div>
-                <div>
-                  <dt>Location</dt>
-                  <dd id="about-location">Dhaka, Bangladesh</dd>
-                </div>
-                <div>
-                  <dt>Availability</dt>
-                  <dd id="about-availability">Open for freelance &amp; collaborations</dd>
-                </div>
-                <div>
-                  <dt>Resume</dt>
-                  <dd><a id="about-resume-link" href="#contact">Request CV</a></dd>
-                </div>
-              </dl>
             </div>
           </div>
+
+          <div id="pillars-grid" class="pillars-grid"></div>
         </div>
       </section>
 
-      <!-- Selected Work Section -->
-      <section id="work" class="section section-alt">
+      <!-- Services -->
+      <section id="services" class="section section-alt">
         <div class="container">
-          <div class="section-header-row">
-            <div>
-              <p class="section-index">02. Selected Work</p>
-              <h2>Featured projects &amp; case studies.</h2>
-            </div>
-            <div id="project-filters" class="filter-bar" role="tablist" aria-label="Filter projects"></div>
+          <div class="section-head">
+            <p class="section-kicker">Services</p>
+            <h2>What I Do</h2>
+            <p class="section-sub">I provide a range of creative digital services tailored to help brands stand out and grow:</p>
           </div>
 
-          <div id="projects-grid" class="projects-grid"></div>
+          <div id="services-grid" class="services-grid"></div>
         </div>
       </section>
 
-      <!-- Skills Section -->
-      <section id="skills" class="section">
+      <!-- Creative Tools -->
+      <section id="tools" class="section">
         <div class="container">
-          <div class="section-header-row">
-            <div>
-              <p class="section-index">03. Capabilities</p>
-              <h2>Core skills &amp; tools.</h2>
-            </div>
+          <div class="section-head">
+            <p class="section-kicker">Workflow</p>
+            <h2>My Creative Tools</h2>
+            <p class="section-sub">I work with modern creative tools and technologies to deliver top-tier digital content:</p>
           </div>
 
-          <div id="skills-grid" class="skills-grid"></div>
+          <div id="tools-grid" class="tools-grid"></div>
         </div>
       </section>
 
-      <!-- Experience, Education & Certificates -->
-      <section id="resume" class="section section-alt">
+      <!-- Mission -->
+      <section id="mission" class="section section-alt mission-section">
         <div class="container">
-          <div class="timeline-two-col">
-            <div>
-              <p class="section-index">04. Experience</p>
-              <h2>Work &amp; journey.</h2>
-              <div id="experience-list" class="timeline-list"></div>
-            </div>
-
-            <div>
-              <p class="section-index">05. Education</p>
-              <h2>Academic background.</h2>
-              <div id="education-list" class="timeline-list"></div>
-            </div>
-          </div>
-
-          <div class="certs-block">
-            <p class="section-index">06. Recognition</p>
-            <h3>Certificates &amp; achievements</h3>
-            <div id="certs-grid" class="certs-grid"></div>
+          <div class="mission-inner">
+            <p class="section-kicker">Purpose &amp; Vision</p>
+            <h2 id="mission-heading">My Mission</h2>
+            <blockquote id="mission-quote">
+              “My mission is to combine creativity, technology, and innovation to deliver quality digital content that helps brands communicate better, attract audiences, and grow online.”
+            </blockquote>
           </div>
         </div>
       </section>
 
-      <!-- Contact Section -->
+      <!-- Contact / Let's Connect -->
       <section id="contact" class="section">
         <div class="container">
-          <div class="two-col-editorial contact-grid">
+          <div class="contact-layout">
             <div class="contact-info">
-              <p class="section-index">07. Contact</p>
-              <h2>Let’s create something meaningful together.</h2>
-              <p class="lead-prose">
-                Have a project in mind, a freelance opportunity, or just want to say hello? Send a message directly using the form and it will land straight in my inbox.
+              <p class="section-kicker">Get In Touch</p>
+              <h2 id="contact-heading">Let's Connect!</h2>
+              <p class="contact-bio" id="contact-bio">
+                I am always excited to explore new opportunities, collaborate with creative people, and work with businesses from around the world. Let's turn your ideas into something extraordinary!
               </p>
 
-              <div class="contact-direct">
-                <a id="contact-email" href="mailto:Sharminakter320820@gmail.com">Sharminakter320820@gmail.com</a>
-                <span id="contact-phone"></span>
-                <span id="contact-location">Dhaka, Bangladesh</span>
-              </div>
+              <div class="contact-methods">
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">Email Address</span>
+                    <strong id="display-email">sa4837022@gmail.com</strong>
+                  </div>
+                  <div class="contact-row-actions">
+                    <button type="button" id="copy-email-btn" class="btn btn-outline btn-sm">Copy</button>
+                    <a id="mail-email-btn" href="mailto:sa4837022@gmail.com" class="btn btn-primary btn-sm">Mail</a>
+                  </div>
+                </div>
 
-              <div id="social-links" class="social-links"></div>
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">WhatsApp</span>
+                    <strong id="display-whatsapp" class="tabular-nums">+8801353644425</strong>
+                  </div>
+                  <div class="contact-row-actions">
+                    <a id="chat-wa-btn" href="https://wa.me/8801353644425" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Chat Now</a>
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <form id="contact-form" class="contact-form">
-              <div class="field-row">
-                <div class="field-group">
-                  <label for="c-name">Your name</label>
-                  <input id="c-name" type="text" maxlength="80" required placeholder="Full name" />
-                </div>
-                <div class="field-group">
-                  <label for="c-email">Email address</label>
-                  <input id="c-email" type="email" maxlength="160" required placeholder="you@example.com" />
-                </div>
+            <form id="whatsapp-form" class="contact-form">
+              <div class="form-head">
+                <h3>Send a Quick Message</h3>
+                <p>Fill out your project idea and send it directly to my WhatsApp.</p>
               </div>
 
               <div class="field-group">
-                <label for="c-subject">Subject</label>
-                <input id="c-subject" type="text" maxlength="120" required placeholder="Project inquiry or collaboration" />
+                <label for="wf-name">Your Name</label>
+                <input id="wf-name" type="text" maxlength="80" required placeholder="Enter your name" />
               </div>
 
               <div class="field-group">
-                <label for="c-message">Message</label>
-                <textarea id="c-message" rows="5" maxlength="2000" required placeholder="Tell me about your project or idea…"></textarea>
+                <label for="wf-service">Service Needed</label>
+                <select id="wf-service" required></select>
               </div>
 
-              <p id="contact-status" class="form-status hidden" role="status"></p>
+              <div class="field-group">
+                <label for="wf-details">Project Details</label>
+                <textarea id="wf-details" rows="4" maxlength="2000" required placeholder="Tell me about your idea or brand..."></textarea>
+              </div>
 
-              <button type="submit" id="contact-submit-btn" class="btn btn-primary">Send Message</button>
+              <button type="submit" id="wf-submit-btn" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Send via WhatsApp</span>
+              </button>
+              <p id="wf-status" class="form-status hidden" role="status"></p>
             </form>
           </div>
         </div>
@@ -262,44 +260,23 @@
     <!-- Footer -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p id="footer-copy">© 2026 Sharmin Akter. All rights reserved.</p>
-        <div class="footer-actions">
+        <p id="footer-copy">© 2026 Sharmin Akter. Turning Creative Ideas into Digital Experiences.</p>
+        <div class="footer-links">
           <button type="button" id="theme-toggle-btn" class="btn btn-text btn-sm">Dark mode</button>
           <button type="button" id="open-admin-footer" class="btn btn-text btn-sm">Admin Studio</button>
+          <a href="#home" class="btn btn-text btn-sm">Back to Top ↑</a>
         </div>
       </div>
     </footer>
 
-    <!-- Project Lightbox Modal -->
-    <div id="project-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="proj-modal-title">
-      <div class="modal-card modal-lg">
-        <div class="lightbox-media">
-          <img id="proj-modal-img" src="" alt="" referrerpolicy="no-referrer" />
-          <button type="button" class="lightbox-close" data-close-modal="project-modal" aria-label="Close">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
-          </button>
-        </div>
-        <div class="lightbox-body">
-          <p class="meta-line" id="proj-modal-meta"></p>
-          <h2 id="proj-modal-title"></h2>
-          <p id="proj-modal-desc" class="lead-prose"></p>
-          <p id="proj-modal-tools" class="meta-line"></p>
-          <div class="lightbox-actions">
-            <a id="proj-modal-live" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm hidden">Live Preview</a>
-            <a id="proj-modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm hidden">Source Code</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Admin Studio Full-Height Drawer -->
+    <!-- Admin Studio Drawer -->
     <aside id="admin-overlay" class="admin-overlay hidden" role="dialog" aria-modal="true" aria-label="Admin Studio">
       <div class="admin-backdrop" id="admin-backdrop"></div>
       <div class="admin-panel">
         <header class="admin-header">
           <div>
             <h2>Admin Studio</h2>
-            <p class="meta-line" id="admin-user-label">Manage every section live via Firebase</p>
+            <p class="meta-line" id="admin-user-label">Edit your portfolio live via Firebase</p>
           </div>
           <div class="admin-header-actions">
             <button type="button" id="admin-signout-btn" class="btn btn-outline btn-sm hidden">Sign out</button>
@@ -309,37 +286,33 @@
           </div>
         </header>
 
-        <!-- Auth Gate inside Admin Panel -->
         <div id="admin-auth-gate" class="admin-gate">
-          <h3>Sign in as Owner</h3>
-          <p>Sign in with your Google account (<strong>Sharminakter320820@gmail.com</strong>) to edit your portfolio, projects, skills, resume, and read visitor messages.</p>
+          <h3>Owner Sign In</h3>
+          <p>Sign in with <strong>Sharminakter320820@gmail.com</strong> using Google to edit your profile, services, tools, pillars, mission, and read incoming inquiries.</p>
           <button type="button" id="admin-google-btn" class="btn btn-primary">Continue with Google</button>
           <p id="admin-auth-error" class="form-status error hidden"></p>
         </div>
 
-        <!-- Wrong Account Warning -->
         <div id="admin-denied-gate" class="admin-gate hidden">
           <h3>Admin access restricted</h3>
-          <p id="admin-denied-text">This account does not have edit permission for this portfolio.</p>
+          <p id="admin-denied-text">Only the site owner can modify this portfolio.</p>
           <button type="button" id="admin-switch-btn" class="btn btn-outline">Switch account</button>
         </div>
 
-        <!-- Admin CMS Workspace -->
         <div id="admin-workspace" class="admin-workspace hidden">
           <div class="admin-tabs" role="tablist">
             <button type="button" class="admin-tab active" data-admin-tab="profile">Profile</button>
-            <button type="button" class="admin-tab" data-admin-tab="projects">Projects</button>
-            <button type="button" class="admin-tab" data-admin-tab="skills">Skills</button>
-            <button type="button" class="admin-tab" data-admin-tab="timeline">Resume</button>
-            <button type="button" class="admin-tab" data-admin-tab="certs">Certificates</button>
+            <button type="button" class="admin-tab" data-admin-tab="pillars">About Pillars</button>
+            <button type="button" class="admin-tab" data-admin-tab="services">Services</button>
+            <button type="button" class="admin-tab" data-admin-tab="tools">Tools</button>
             <button type="button" class="admin-tab" data-admin-tab="inbox">
               Inbox <span id="admin-unread-count" class="tabular-nums"></span>
             </button>
           </div>
 
           <div id="admin-seed-bar" class="seed-bar hidden">
-            <span>Database is currently empty. Load starter content into Firebase so you can edit everything easily?</span>
-            <button type="button" id="seed-starter-btn" class="btn btn-primary btn-sm">Load Starter Content</button>
+            <span>Save your current content to Firebase so every edit persists live?</span>
+            <button type="button" id="seed-starter-btn" class="btn btn-primary btn-sm">Save to Firebase</button>
           </div>
 
           <div id="admin-body" class="admin-body"></div>
@@ -347,21 +320,21 @@
       </div>
     </aside>
 
-    <!-- Confirm Dialog -->
+    <!-- Confirm Modal -->
     <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
       <div class="modal-card modal-sm">
-        <div class="lightbox-body">
-          <h3 id="confirm-title">Confirm action</h3>
-          <p id="confirm-message" class="meta-line" style="margin-top:8px;"></p>
-          <div class="lightbox-actions" style="justify-content:flex-end;margin-top:20px;">
-            <button type="button" class="btn btn-outline btn-sm" data-close-modal="confirm-modal">Cancel</button>
-            <button type="button" id="confirm-ok-btn" class="btn btn-danger btn-sm">Delete</button>
+        <div class="confirm-body">
+          <h3 id="confirm-title">Confirm</h3>
+          <p id="confirm-message" class="meta-line"></p>
+          <div class="confirm-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="confirm-cancel-btn">Cancel</button>
+            <button type="button" class="btn btn-danger btn-sm" id="confirm-ok-btn">Delete</button>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Toasts -->
+    <!-- Toast Container -->
     <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
     <script type="module" src="./app.js"></script>

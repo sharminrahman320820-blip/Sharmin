@@ -40,7 +40,7 @@ service cloud.firestore {
     }
 
     function isValidSafeUrl(url) {
-      return url is string && url.size() <= 500 && (
+      return url is string && url.size() <= 600 && (
         url.size() == 0 ||
         url.matches('^https://.*$') ||
         url.matches('^http://.*$') ||
@@ -49,113 +49,78 @@ service cloud.firestore {
       );
     }
 
-    // ─── Portfolio Validation Blueprints ───────────────────────────────
+    // ─── Validation Blueprints ─────────────────────────────────────────
     function isValidPortfolioSite(data) {
       return data.keys().hasAll([
-          'fullName', 'brandMark', 'tagline', 'heroHeadline', 'heroBio', 'heroImageUrl',
-          'aboutHeading', 'aboutBio', 'location', 'email', 'phone', 'resumeUrl', 'availability',
-          'stat1Label', 'stat1Value', 'stat2Label', 'stat2Value', 'stat3Label', 'stat3Value',
-          'socialGithub', 'socialLinkedin', 'socialFacebook', 'socialInstagram', 'socialBehance',
-          'accentColor', 'updatedAt'
+          'fullName', 'brandMark', 'roleTagline', 'heroHeadline', 'heroBio', 'heroImageUrl',
+          'specialistLabel', 'specialtiesText', 'stat1Value', 'stat1Label', 'stat2Value', 'stat2Label',
+          'aboutHeading', 'aboutBio', 'missionHeading', 'missionQuote', 'contactHeading', 'contactBio',
+          'email', 'whatsappNumber', 'footerText', 'accentColor', 'updatedAt'
         ])
         && data.keys().hasOnly([
-          'fullName', 'brandMark', 'tagline', 'heroHeadline', 'heroBio', 'heroImageUrl',
-          'aboutHeading', 'aboutBio', 'location', 'email', 'phone', 'resumeUrl', 'availability',
-          'stat1Label', 'stat1Value', 'stat2Label', 'stat2Value', 'stat3Label', 'stat3Value',
-          'socialGithub', 'socialLinkedin', 'socialFacebook', 'socialInstagram', 'socialBehance',
-          'accentColor', 'updatedAt'
+          'fullName', 'brandMark', 'roleTagline', 'heroHeadline', 'heroBio', 'heroImageUrl',
+          'specialistLabel', 'specialtiesText', 'stat1Value', 'stat1Label', 'stat2Value', 'stat2Label',
+          'aboutHeading', 'aboutBio', 'missionHeading', 'missionQuote', 'contactHeading', 'contactBio',
+          'email', 'whatsappNumber', 'footerText', 'accentColor', 'updatedAt'
         ])
         && data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 80
         && data.brandMark is string && data.brandMark.size() >= 1 && data.brandMark.size() <= 30
-        && data.tagline is string && data.tagline.size() <= 160
-        && data.heroHeadline is string && data.heroHeadline.size() >= 1 && data.heroHeadline.size() <= 140
-        && data.heroBio is string && data.heroBio.size() <= 600
+        && data.roleTagline is string && data.roleTagline.size() <= 140
+        && data.heroHeadline is string && data.heroHeadline.size() >= 1 && data.heroHeadline.size() <= 160
+        && data.heroBio is string && data.heroBio.size() <= 700
         && isValidSafeUrl(data.heroImageUrl)
-        && data.aboutHeading is string && data.aboutHeading.size() <= 120
-        && data.aboutBio is string && data.aboutBio.size() <= 1500
-        && data.location is string && data.location.size() <= 80
-        && data.email is string && data.email.size() <= 160
-        && data.phone is string && data.phone.size() <= 40
-        && isValidSafeUrl(data.resumeUrl)
-        && data.availability is string && data.availability.size() <= 80
-        && data.stat1Label is string && data.stat1Label.size() <= 40
+        && data.specialistLabel is string && data.specialistLabel.size() <= 80
+        && data.specialtiesText is string && data.specialtiesText.size() <= 240
         && data.stat1Value is string && data.stat1Value.size() <= 24
-        && data.stat2Label is string && data.stat2Label.size() <= 40
+        && data.stat1Label is string && data.stat1Label.size() <= 48
         && data.stat2Value is string && data.stat2Value.size() <= 24
-        && data.stat3Label is string && data.stat3Label.size() <= 40
-        && data.stat3Value is string && data.stat3Value.size() <= 24
-        && isValidSafeUrl(data.socialGithub)
-        && isValidSafeUrl(data.socialLinkedin)
-        && isValidSafeUrl(data.socialFacebook)
-        && isValidSafeUrl(data.socialInstagram)
-        && isValidSafeUrl(data.socialBehance)
+        && data.stat2Label is string && data.stat2Label.size() <= 48
+        && data.aboutHeading is string && data.aboutHeading.size() <= 120
+        && data.aboutBio is string && data.aboutBio.size() <= 1200
+        && data.missionHeading is string && data.missionHeading.size() <= 80
+        && data.missionQuote is string && data.missionQuote.size() <= 600
+        && data.contactHeading is string && data.contactHeading.size() <= 80
+        && data.contactBio is string && data.contactBio.size() <= 500
+        && data.email is string && data.email.size() <= 160
+        && data.whatsappNumber is string && data.whatsappNumber.size() <= 32
+        && data.footerText is string && data.footerText.size() <= 160
         && isValidHexColor(data.accentColor)
         && data.updatedAt is timestamp;
     }
 
-    function isValidPortfolioProject(data) {
-      return data.keys().hasAll([
-          'title', 'category', 'summary', 'description', 'imageUrl', 'liveUrl',
-          'repoUrl', 'year', 'tools', 'featured', 'sortOrder', 'createdAt', 'updatedAt'
-        ])
-        && data.keys().hasOnly([
-          'title', 'category', 'summary', 'description', 'imageUrl', 'liveUrl',
-          'repoUrl', 'year', 'tools', 'featured', 'sortOrder', 'createdAt', 'updatedAt'
-        ])
+    function isValidPillar(data) {
+      return data.keys().hasAll(['title', 'description', 'sortOrder', 'updatedAt'])
+        && data.keys().hasOnly(['title', 'description', 'sortOrder', 'updatedAt'])
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 80
+        && data.description is string && data.description.size() >= 1 && data.description.size() <= 300
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 10000
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidService(data) {
+      return data.keys().hasAll(['title', 'description', 'sortOrder', 'updatedAt'])
+        && data.keys().hasOnly(['title', 'description', 'sortOrder', 'updatedAt'])
         && data.title is string && data.title.size() >= 1 && data.title.size() <= 100
-        && data.category is string && data.category.size() >= 1 && data.category.size() <= 40
-        && data.summary is string && data.summary.size() <= 400
-        && data.description is string && data.description.size() <= 2000
-        && isValidSafeUrl(data.imageUrl)
-        && isValidSafeUrl(data.liveUrl)
-        && isValidSafeUrl(data.repoUrl)
-        && data.year is string && data.year.size() <= 16
-        && data.tools is string && data.tools.size() <= 160
-        && data.featured is bool
-        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 10000
-        && data.createdAt is timestamp
-        && data.updatedAt is timestamp;
-    }
-
-    function isValidPortfolioSkill(data) {
-      return data.keys().hasAll(['name', 'category', 'level', 'sortOrder', 'updatedAt'])
-        && data.keys().hasOnly(['name', 'category', 'level', 'sortOrder', 'updatedAt'])
-        && data.name is string && data.name.size() >= 1 && data.name.size() <= 60
-        && data.category is string && data.category.size() >= 1 && data.category.size() <= 40
-        && data.level is number && data.level >= 0 && data.level <= 100
+        && data.description is string && data.description.size() >= 1 && data.description.size() <= 400
         && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 10000
         && data.updatedAt is timestamp;
     }
 
-    function isValidPortfolioTimeline(data) {
-      return data.keys().hasAll(['type', 'title', 'organization', 'period', 'description', 'sortOrder', 'updatedAt'])
-        && data.keys().hasOnly(['type', 'title', 'organization', 'period', 'description', 'sortOrder', 'updatedAt'])
-        && data.type in ['education', 'experience']
-        && data.title is string && data.title.size() >= 1 && data.title.size() <= 100
-        && data.organization is string && data.organization.size() >= 1 && data.organization.size() <= 120
-        && data.period is string && data.period.size() >= 1 && data.period.size() <= 60
-        && data.description is string && data.description.size() <= 500
-        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 10000
-        && data.updatedAt is timestamp;
-    }
-
-    function isValidPortfolioCertificate(data) {
-      return data.keys().hasAll(['title', 'issuer', 'year', 'credentialUrl', 'sortOrder', 'updatedAt'])
-        && data.keys().hasOnly(['title', 'issuer', 'year', 'credentialUrl', 'sortOrder', 'updatedAt'])
-        && data.title is string && data.title.size() >= 1 && data.title.size() <= 100
-        && data.issuer is string && data.issuer.size() >= 1 && data.issuer.size() <= 100
-        && data.year is string && data.year.size() <= 16
-        && isValidSafeUrl(data.credentialUrl)
-        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 10000
-        && data.updatedAt is timestamp;
-    }
-
-    function isValidPortfolioMessage(data) {
-      return data.keys().hasAll(['name', 'email', 'subject', 'message', 'read', 'createdAt'])
-        && data.keys().hasOnly(['name', 'email', 'subject', 'message', 'read', 'createdAt'])
+    function isValidTool(data) {
+      return data.keys().hasAll(['badge', 'name', 'description', 'sortOrder', 'updatedAt'])
+        && data.keys().hasOnly(['badge', 'name', 'description', 'sortOrder', 'updatedAt'])
+        && data.badge is string && data.badge.size() >= 1 && data.badge.size() <= 6
         && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
-        && data.email is string && data.email.size() >= 3 && data.email.size() <= 160 && data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')
-        && data.subject is string && data.subject.size() >= 1 && data.subject.size() <= 120
+        && data.description is string && data.description.size() >= 1 && data.description.size() <= 160
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 10000
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidMessage(data) {
+      return data.keys().hasAll(['name', 'serviceName', 'message', 'read', 'createdAt'])
+        && data.keys().hasOnly(['name', 'serviceName', 'message', 'read', 'createdAt'])
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.serviceName is string && data.serviceName.size() >= 1 && data.serviceName.size() <= 120
         && data.message is string && data.message.size() >= 1 && data.message.size() <= 2000
         && data.read is bool
         && data.createdAt is timestamp;
@@ -163,84 +128,66 @@ service cloud.firestore {
 
     // ─── /portfolioSite/{docId} (Public Read, Admin Write) ──────────────
     match /portfolioSite/{docId} {
-      allow get: if isValidId(docId) && docId == 'profile';
+      allow get: if isValidId(docId) && docId == 'main';
       allow list: if false;
 
-      allow create: if isAdmin() && isValidId(docId) && docId == 'profile'
+      allow create: if isAdmin() && isValidId(docId) && docId == 'main'
         && isValidPortfolioSite(incoming())
         && incoming().updatedAt == request.time;
 
-      allow update: if isAdmin() && isValidId(docId) && docId == 'profile'
+      allow update: if isAdmin() && isValidId(docId) && docId == 'main'
         && isValidPortfolioSite(incoming())
         && incoming().updatedAt == request.time;
 
       allow delete: if false;
     }
 
-    // ─── /portfolioProjects/{projectId} (Public Read, Admin Write) ──────
-    match /portfolioProjects/{projectId} {
-      allow get: if isValidId(projectId);
+    // ─── /portfolioPillars/{pillarId} (Public Read, Admin Write) ────────
+    match /portfolioPillars/{pillarId} {
+      allow get: if isValidId(pillarId);
       allow list: if resource.data.title is string;
 
-      allow create: if isAdmin() && isValidId(projectId)
-        && isValidPortfolioProject(incoming())
-        && incoming().createdAt == request.time
+      allow create: if isAdmin() && isValidId(pillarId)
+        && isValidPillar(incoming())
         && incoming().updatedAt == request.time;
 
-      allow update: if isAdmin() && isValidId(projectId)
-        && isValidPortfolioProject(incoming())
-        && incoming().createdAt == existing().createdAt
+      allow update: if isAdmin() && isValidId(pillarId)
+        && isValidPillar(incoming())
         && incoming().updatedAt == request.time;
 
-      allow delete: if isAdmin() && isValidId(projectId);
+      allow delete: if isAdmin() && isValidId(pillarId);
     }
 
-    // ─── /portfolioSkills/{skillId} (Public Read, Admin Write) ──────────
-    match /portfolioSkills/{skillId} {
-      allow get: if isValidId(skillId);
+    // ─── /portfolioServices/{serviceId} (Public Read, Admin Write) ──────
+    match /portfolioServices/{serviceId} {
+      allow get: if isValidId(serviceId);
+      allow list: if resource.data.title is string;
+
+      allow create: if isAdmin() && isValidId(serviceId)
+        && isValidService(incoming())
+        && incoming().updatedAt == request.time;
+
+      allow update: if isAdmin() && isValidId(serviceId)
+        && isValidService(incoming())
+        && incoming().updatedAt == request.time;
+
+      allow delete: if isAdmin() && isValidId(serviceId);
+    }
+
+    // ─── /portfolioTools/{toolId} (Public Read, Admin Write) ────────────
+    match /portfolioTools/{toolId} {
+      allow get: if isValidId(toolId);
       allow list: if resource.data.name is string;
 
-      allow create: if isAdmin() && isValidId(skillId)
-        && isValidPortfolioSkill(incoming())
+      allow create: if isAdmin() && isValidId(toolId)
+        && isValidTool(incoming())
         && incoming().updatedAt == request.time;
 
-      allow update: if isAdmin() && isValidId(skillId)
-        && isValidPortfolioSkill(incoming())
+      allow update: if isAdmin() && isValidId(toolId)
+        && isValidTool(incoming())
         && incoming().updatedAt == request.time;
 
-      allow delete: if isAdmin() && isValidId(skillId);
-    }
-
-    // ─── /portfolioTimeline/{itemId} (Public Read, Admin Write) ─────────
-    match /portfolioTimeline/{itemId} {
-      allow get: if isValidId(itemId);
-      allow list: if resource.data.title is string;
-
-      allow create: if isAdmin() && isValidId(itemId)
-        && isValidPortfolioTimeline(incoming())
-        && incoming().updatedAt == request.time;
-
-      allow update: if isAdmin() && isValidId(itemId)
-        && isValidPortfolioTimeline(incoming())
-        && incoming().updatedAt == request.time;
-
-      allow delete: if isAdmin() && isValidId(itemId);
-    }
-
-    // ─── /portfolioCertificates/{certId} (Public Read, Admin Write) ─────
-    match /portfolioCertificates/{certId} {
-      allow get: if isValidId(certId);
-      allow list: if resource.data.title is string;
-
-      allow create: if isAdmin() && isValidId(certId)
-        && isValidPortfolioCertificate(incoming())
-        && incoming().updatedAt == request.time;
-
-      allow update: if isAdmin() && isValidId(certId)
-        && isValidPortfolioCertificate(incoming())
-        && incoming().updatedAt == request.time;
-
-      allow delete: if isAdmin() && isValidId(certId);
+      allow delete: if isAdmin() && isValidId(toolId);
     }
 
     // ─── /portfolioMessages/{msgId} (Public Create, Admin Read/Manage) ─
@@ -249,15 +196,14 @@ service cloud.firestore {
       allow list: if isAdmin() && resource.data.name is string;
 
       allow create: if isValidId(msgId)
-        && isValidPortfolioMessage(incoming())
+        && isValidMessage(incoming())
         && incoming().read == false
         && incoming().createdAt == request.time;
 
       allow update: if isAdmin() && isValidId(msgId)
-        && isValidPortfolioMessage(incoming())
+        && isValidMessage(incoming())
         && incoming().name == existing().name
-        && incoming().email == existing().email
-        && incoming().subject == existing().subject
+        && incoming().serviceName == existing().serviceName
         && incoming().message == existing().message
         && incoming().createdAt == existing().createdAt
         && incoming().diff(existing()).affectedKeys().hasOnly(['read']);
